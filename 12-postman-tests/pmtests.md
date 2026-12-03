@@ -30,6 +30,26 @@
 ## Part 4: Run your whole collection
 | Name | Request | Status Check | Result |
 |---|---|---|---|
-| Log in | 
+| Log in | POST/https://restful-booker.herokuapp.com/auth | 200 | Passed |
+| Making booking | POST/https://restful-booker.herokuapp.com/booking | 200 | Passed |
+| Get booking | GET/https://restful-booker.herokuapp.com/booking/{{bookingid}} | 200 | Passed |
+| Change booking | PUT/https://restful-booker.herokuapp.com/booking/{{bookingid}} | 200 | Passed |
+| Cancel booking | DELETE/https://restful-booker.herokuapp.com/booking/{{bookingid}} | 201 | Passed |
+| Get after cancel | GET/https://restful-booker.herokuapp.com/booking/{{bookingid}} | 404 | Passed |
+
+<img width="2868" height="1629" alt="Screenshot 2026-12-03 175007" src="https://github.com/user-attachments/assets/6af702f7-247d-434c-a881-e9422f4faca1" />
+<img width="2845" height="1592" alt="Screenshot 2026-12-03 175307" src="https://github.com/user-attachments/assets/0235c31d-3127-4aba-a0d7-8c3b195cc045" />
+<img width="2861" height="1631" alt="Screenshot 2026-12-03 175759" src="https://github.com/user-attachments/assets/cf767fd6-0f93-4772-a8e8-10290b7a3f23" />
+<img width="2850" height="1632" alt="Screenshot 2026-12-03 180334" src="https://github.com/user-attachments/assets/39cefbcc-ca1c-402a-9d26-a22137509a65" />
+<img width="2861" height="1660" alt="Screenshot 2026-12-03 180538" src="https://github.com/user-attachments/assets/cf26515e-2a18-47e9-a918-884d2d3d901f" />
+<img width="2866" height="1641" alt="Screenshot 2026-12-03 180621" src="https://github.com/user-attachments/assets/257602d4-0ced-435b-9a4f-b071de261435" />
+<img width="2835" height="1646" alt="Screenshot 2026-12-03 180858" src="https://github.com/user-attachments/assets/19500fdb-721a-4636-a393-cbc4954284a6" />
+
+
+
+
+
+
+
 
 
