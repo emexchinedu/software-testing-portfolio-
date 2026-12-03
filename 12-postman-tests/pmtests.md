@@ -27,6 +27,9 @@
  - I learned how to save a booking with a name, so I don't have to search for the booking ID every time.
  - I also learned how to save my token automatically, so I don't need to copy and paste it whenever I want to make changes to a booking.
 
-
+## Part 4: Run your whole collection
+| Name | Request | Status Check | Result |
+|---|---|---|---|
+| Log in | 
 
 
