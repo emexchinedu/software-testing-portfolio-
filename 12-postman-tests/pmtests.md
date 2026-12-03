@@ -18,5 +18,15 @@
 <img width="2840" height="1582" alt="firstname removed" src="https://github.com/user-attachments/assets/d9323014-4455-4b64-894e-00932f26b0ed" />
 
 
+## Part 3: Sticky notes for the booking number and the key
+
+<img width="2868" height="1643" alt="put" src="https://github.com/user-attachments/assets/11ffb5f3-802d-4bdb-ae35-319f2a79c14b" />
+
+ 
+
+ - I learned how to save a booking with a name, so I don't have to search for the booking ID every time.
+ - I also learned how to save my token automatically, so I don't need to copy and paste it whenever I want to make changes to a booking.
+
+
 
 
