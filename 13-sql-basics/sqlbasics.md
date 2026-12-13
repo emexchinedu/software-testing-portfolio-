@@ -38,6 +38,30 @@
 | 2 | SELECT * FROM bookings WHERE firstname = '' | 0 rows | A booking with no firstname displayed | Fail | Musa |
 | 3 | SELECT * FROM bookings WHERE checkin > checkout | 0 rows | A booking with a checkout and checkin displayed | Fail | Tobi Lawal |
 
+- <img width="2864" height="1638" alt="Screenshot 2026-12-13 163426" src="https://github.com/user-attachments/assets/4a71bf4d-a565-45b8-bc23-f2b846c5ca4b" />
+- <img width="2847" height="1643" alt="Screenshot 2026-12-13 163509" src="https://github.com/user-attachments/assets/e8def9e8-427d-49d9-917e-c86eb324c46e" />
+- <img width="2864" height="1622" alt="Screenshot 2026-12-13 170108" src="https://github.com/user-attachments/assets/81ab026e-bea2-48b7-8c19-f1d6c0625e73" />
+
+- Ask the book for any booking with a price of exactly 0. What did you find? Is it a bug, or a question for the team? Say why in one sentence? Its a bug, A booking shouldn’t be saved in the system until a payment or deposit has been made.
+- Ask the book for every booking where the first name is Ada and the last name is Okafor. How many rows? Look at every box in those rows. What do you notice? Which smart guessing word is this (Empty, Wrong, Edge, Weird, Twice, Interrupt, Device)? Bug, or question for the team? There are two rows with the same booking details. I noticed that “Smart Guessing” appears twice. I have a question for the team.
+
+- <img width="2863" height="1636" alt="Screenshot 2026-12-13 171644" src="https://github.com/user-attachments/assets/b4de10b4-b0bb-43f9-b682-c8b9a7b3f99e" />
+- <img width="2866" height="1645" alt="Screenshot 2026-12-13 172648" src="https://github.com/user-attachments/assets/969195b5-7ce6-40d8-bfd0-956307c1b0f1" />
+
+| Title | Query | Expected | Actual | Priority | 
+|-|-|-|-|-|
+| Any booking with a price below zero | SELECT * FROM bookings WHERE totalprice < 0 | No rows should be displayed, and it must not be possible to save the item to the system | Highest |
+
+- <img width="2864" height="1638" alt="Screenshot 2026-12-13 163426" src="https://github.com/user-attachments/assets/1971ab7c-af6a-4715-8d57-fbe1c993003a" />
+
+  ## PART 4
+  
+
+
+
+
+
+
 
 
 
