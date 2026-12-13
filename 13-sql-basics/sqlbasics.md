@@ -56,6 +56,23 @@
 
   ## PART 4
   
+| # | Query | Expected | Actual | Result |
+|---|---|---|---|---|
+| 1 | SELECT * FROM bookings WHERE depositpaid = 'no' AND status = 'confirmed'; | Bookings with no deposit should appear | five bookings with no deposit displayed | Pass |
+| 2 | SELECT * FROM bookings WHERE room = 'Suite' AND totalprice = 900 | Bookings with suite and less 900 should appear | three bookings with the query displayed | Pass |
+| 3 | SELECT firstname, totalprice FROM bookings ORDER BY totalprice ASC; | Bookings showing from the cheapest price should display | 12 bookings showing from cheapest price displayed | Pass |
+| 4 | SELECT COUNT (*) FROM bookings WHERE status = 'cancelled' | A Number should display | 2 displayed | Pass |
+| 5 | SELECT COUNT (*) FROM bookings WHERE room = 'Suite' | A number should display | 3 displayed | Pass |
+
+<img width="2845" height="1648" alt="Screenshot 2026-12-13 181625" src="https://github.com/user-attachments/assets/71a23e22-052c-4fe6-ba6d-4a884fb6392a" />
+<img width="2875" height="1541" alt="Screenshot 2026-12-13 181552" src="https://github.com/user-attachments/assets/478d67bc-9553-4053-ac48-263b46f0a791" />
+<img width="2852" height="1641" alt="Screenshot 2026-12-13 183421" src="https://github.com/user-attachments/assets/1db48ad9-c82b-4724-90be-a265e91c8674" />
+<img width="2819" height="1625" alt="Screenshot 2026-12-13 185131" src="https://github.com/user-attachments/assets/75a05ebf-f514-42ac-9c7a-62c4ef856203" />
+<img width="2835" height="1632" alt="Screenshot 2026-12-13 185033" src="https://github.com/user-attachments/assets/63dffbd8-bf75-4a5a-9598-90054f01b63f" />
+
+- The front desk screen says “3 cancelled bookings”. What does the book say? What would you do? The book confirms that two were cancelled. I need to check with the front desk and the postman. If they confirm that three were cancelled, I’ll report it as a bug.
+- A tester checks the database even when the response is **200 OK** to confirm that the record was actually saved correctly and that no data is missing.
+
 
 
 
