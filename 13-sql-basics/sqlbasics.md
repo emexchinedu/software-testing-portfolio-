@@ -31,6 +31,13 @@
 - <img width="2819" height="1566" alt="Screenshot 2026-12-13 160557" src="https://github.com/user-attachments/assets/c1613b0a-3e81-4fc6-9bdc-8ed4fda0b27b" />
 - <img width="2852" height="1627" alt="Screenshot 2026-12-13 162333" src="https://github.com/user-attachments/assets/779eda27-1fc3-4668-8df7-f8165942d62d" />
 
+## PART 3
+| # | Query | Expected | Actual | Result | Who is it? |
+|---|---|---|---|---|---|
+| 1 | SELECT * FROM bookings WHERE totalprice < 0 | 0 rows | A booking with totalprice -100 displayed | Fail | Funke Ade |
+| 2 | SELECT * FROM bookings WHERE firstname = '' | 0 rows | A booking with no firstname displayed | Fail | Musa |
+| 3 | SELECT * FROM bookings WHERE checkin > checkout | 0 rows | A booking with a checkout and checkin displayed | Fail | Tobi Lawal |
+
 
 
 
