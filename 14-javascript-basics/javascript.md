@@ -28,3 +28,18 @@ have to change your code? In the box containing the number of nights.
 
 
 ## PART 3
+
+| Check | Values used | Expected Output | Actual Output |
+|---|---|---|---|
+| const price = -100; if (price < 0) { console.log("FAIL: price is " + price);} else { console.log("PASS"); } | -100 | Should show FAIL: price is -100 | Displayed FAIL: price is -100 |
+| const price = 150; if (price < 0) { console.log("FAIL: price is " + price);} else { console.log("PASS"); } | 200 | Should show PASS | Displayed PASS | 
+| const expected = 404; const actual = 404; if (expected === actual) { console.log("PASS"); } else { console.log("FAIL"); } | 404 | Should show PASS | Displayed PASS |
+| const expected = 200; const actual = 200; if (expected === actual) { console.log("PASS"); } else { console.log("FAIL"); } | 200 | Should show PASS | Displayed PASS |
+
+- In Check B, which box did you type first, expected or actual? Why does a tester always do it in
+that order? Expected. A tester always says what should happen before saying whether the test is right or wrong.
+- Your code printed FAIL in some runs. Is that a bug in the hotel system, a bug in your code, or
+neither? It's a bug in the code, because it is not written the way it is supposed to be.
+
+## PART 4
+
