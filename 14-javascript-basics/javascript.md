@@ -42,4 +42,28 @@ that order? Expected. A tester always says what should happen before saying whet
 neither? It's a bug in the code, because it is not written the way it is supposed to be.
 
 ## PART 4
+<img width="2313" height="1610" alt="Screenshot 2026-12-18 180850" src="https://github.com/user-attachments/assets/e6ad4876-8fef-47d2-83d8-e2ff9d49569d" />
+<img width="2297" height="1620" alt="Screenshot 2026-12-18 182548" src="https://github.com/user-attachments/assets/152d13d0-336e-4bf1-9d17-a428e4c65ae9" />
+<img width="2318" height="1625" alt="Screenshot 2026-12-18 183929" src="https://github.com/user-attachments/assets/74ce1cb7-8199-40ca-8ae5-a8b54cc8a88d" />
+
+| Check | Values used | Expected Output | Actual Output |
+|---|---|---|---|
+| | | | |
+| function checkStatus(actual, expected) { if (actual === expected) { return "PASS";} return "FAIL: expected " + expected + " but got " + actual;} console.log(checkStatus(200, 200)) | 200 and 200 | Should show PASS | Displayed PASS |
+| function checkStatus(actual, expected) { if (actual === expected) { return "PASS";} return "FAIL: expected " + expected + " but got " + actual;} console.log(checkStatus(200, 400)) | 200 and 400 | Should show FAIL: expected 400 but got 200 | Displayed FAIL: expected 400 but got 200 |
+| function checkStatus(actual, expected) { if (actual === expected) { return "PASS";} return "FAIL: expected " + expected + " but got " + actual;} console.log(checkStatus(400, 400)) | 400 and 400 | Should show PASS | Displayed PASS | 
+
+## One error on purpose
+<img width="2322" height="1629" alt="Screenshot 2026-12-18 192607" src="https://github.com/user-attachments/assets/f7249abf-9be1-4b07-b646-9d50fbe1ea84" />
+<img width="2299" height="1634" alt="Screenshot 2026-12-18 192627" src="https://github.com/user-attachments/assets/b684cdf9-b903-4d59-ad26-f1ba42f8ade9" />
+
+- What came out for booking.lastname, and what does that word mean? Nothing because no text was added to the lastname
+- <img width="2282" height="1592" alt="Screenshot 2026-12-18 193551" src="https://github.com/user-attachments/assets/96b370c0-3f7a-4b93-9b42-3c5d5a34de0e" />
+- What does the word return do in the recipe? it can tell if its a pass or fail
+- In your own words: why is a tester learning JavaScript? A tester learns JavaScript so they can write code that checks software automatically. The code compares what should happen (expected) with what really happens (actual) and prints PASS or FAIL. This saves time and helps find bugs faster.
+
+
+
+
+
 
